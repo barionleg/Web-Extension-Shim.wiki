@@ -1,5 +1,7 @@
 [Welcome to the Web-Extension-Shim wiki!](https://github.com/barionleg/Web-Extension-Shim/wiki/Home/)
 
+[Transform your existing Google Chrome browser extensions into web applications & contrare
+](https://www.google.com/search?q=Transform+your+existing+Google+Chrome+browser+extensions+into++web+applications+&sca_esv=473f083b8b59860b&sxsrf=APpeQnvnxh8Mwy7sQlXfmWC4AQHlN8q2HQ%3A1789213247981&ei=Pzqlasy5O6u_nsEP_ZKpyAE&biw=1280&bih=591&ved=2ahUKEwiM1crg-uiWAxWrnycCHX1JChkQ4dUDegQIBhAM&uact=5&oq=Transform+your+existing+Google+Chrome+browser+extensions+into++web+applications+&gs_lp=Egxnd3Mtd2l6LXNlcnAiUFRyYW5zZm9ybSB5b3VyIGV4aXN0aW5nIEdvb2dsZSBDaHJvbWUgYnJvd3NlciBleHRlbnNpb25zIGludG8gIHdlYiBhcHBsaWNhdGlvbnMgSK9eUABY5FZwAHgAkAEAmAF8oAH3BKoBAzkuMbgBA8gBAPgBAfgBApgCAaAChQHCAgUQIRigAZgDAJIHAzAuMaAH7wuyBwMwLjG4B4UBwgcDMi0xyAcFgAgB&sclient=gws-wiz-serp)
 began here:  https://stackoverflow.com/questions/55572137/convert-browser-extension-to-regular-website
 
 
